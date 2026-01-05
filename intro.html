@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Introduction</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+    body.intro-page {
+        background-image: url('images/changkhan.jpg');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        min-height: 100vh;
+        margin: 0;
+        position: relative; /* ต้องมี */
+    }
+
+    .container-bottom {
+        position: absolute;
+        bottom: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 90%;
+        max-width: 800px;
+        padding: 20px;
+        background-color: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .intro-title {
+        text-align: center;
+        font-size: 32px;
+        font-weight: bold;
+        color: #ffc107;
+        margin-bottom: 25px;
+    }
+
+    .intro-text {
+        font-size: 18px;
+        line-height: 1.8;
+        color: #333;
+        text-align: justify;
+    }
+
+    .highlight {
+        color: #8e24aa;
+        font-weight: 600;
+    }
+
+    .btn-outline-primary {
+        color: #6a1b9a;           
+        border-color: #6a1b9a;    
+        background-color: #ffffff;
+    }
+
+    .btn-outline-primary:hover {
+        background-color: #e0d4f5;
+        border-color: #4a148c;
+    }
+
+    @media (max-width: 768px) {
+        .container-bottom {
+            width: 95%;
+            padding: 15px;
+        }
+        .intro-title { font-size: 26px; }
+        .intro-text { font-size: 16px; }
+    }
+</style>
+</head>
+<body class="intro-page">
+
+<div class="container-bottom">
+    <h2 class="intro-title mb-4">Introduction</h2>
+    <p class="intro-text">
+        My name is <span class="highlight">Suchada Chidkhoksung</span>.  
+        My nickname is <span class="highlight">Namfon</span>. I am 20 years old.  
+        I am from Nakhon Nayok, Thailand.  
+        I graduated from Nakhon Nayok Technical College 
+        in the Business Computer program. Currently, I am studying Digital Technology 
+        in the Faculty of Industrial Education at King Mongkut’s University of Technology North Bangkok.
+    </p>
+    <div class="d-flex justify-content-between mt-4">
+        <a href="index.html" class="btn btn-secondary">← Previous</a>
+        <a href="education.html" class="btn btn-primary">Next →</a>
+    </div>
+</div>
+
+</body>
+</html>
